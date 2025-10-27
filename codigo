@@ -1,0 +1,13 @@
+Crie um código completo em C++ para o microcontrolador ESP32 que simule um sistema de semáforo inteligente em um cruzamento com 4 semáforos, cada um com 3 LEDs (vermelho, amarelo e verde).
+O sistema deve usar um sensor LDR de 5mm para identificar se é dia ou noite.
+Durante o dia (quando há mais luminosidade), o semáforo da via principal deve permanecer com o sinal verde por mais tempo.
+Durante a noite (baixa luminosidade), todos os semáforos devem ter tempos iguais.
+O tempo de verde deve variar conforme o horário do dia para simular horários de pico (exemplo: 6h–8h, 12h–13h, 18h–19h → verde da via principal dura mais tempo).
+O sistema deve ser automático, sem intervenção manual, e enviar os dados em tempo real para uma página web local hospedada no ESP32.
+A página deve exibir:
+O horário atual.
+Qual semáforo está com o maior tempo de sinal verde (indicando a via com mais movimento).
+O estado atual de cada semáforo.
+O projeto será fixo em uma maquete.
+Faça o código com comentários detalhados em português, explicando o funcionamento de cada parte, desde a leitura do sensor LDR até a comunicação com o servidor web e a lógica de controle dos LEDs.
+Estruture o código de forma clara e didática, ideal para um projeto acadêmico.
